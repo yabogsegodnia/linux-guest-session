@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Guest taskbar
+Exec=/home/guest/.local/bin/guest-panel
+NoDisplay=true

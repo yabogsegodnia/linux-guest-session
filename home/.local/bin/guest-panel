@@ -1,0 +1,14 @@
+#!/bin/bash
+# Pins the guest apps to the Plasma taskbar (runs at every login: the home folder is reset each time).
+# Edit LAUNCHERS to change the pinned apps (desktop file names from /usr/share/applications or ~/.local/share/applications).
+LAUNCHERS='"applications:guest-help.desktop","applications:firefox.desktop"'
+js='panels().forEach(function(p){p.widgets().forEach(function(w){
+ if(w.type=="org.kde.plasma.icontasks"||w.type=="org.kde.plasma.taskmanager"){
+  w.currentConfigGroup=["General"];
+  w.writeConfig("launchers",['"$LAUNCHERS"']);
+  w.reloadConfig();}})})'
+for _ in $(seq 30); do
+  gdbus call --session --dest org.kde.plasmashell --object-path /PlasmaShell \
+    --method org.kde.PlasmaShell.evaluateScript "$js" >/dev/null 2>&1 && exit 0
+  sleep 1
+done

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect width="760" height="170" rx="12" fill="#16181c"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8d93"/></marker></defs>
+<rect x="20" y="40" width="165" height="90" rx="10" fill="#24272d"/>
+<text x="34" y="70" font-size="17" font-weight="600" fill="#ffffff">Log in</text>
+<text x="34" y="94" font-size="12.5" fill="#e8e6e1" opacity=".85">guest, no password</text>
+<path d="M189 85h10" stroke="#8a8d93" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="205" y="40" width="165" height="90" rx="10" fill="#2fa37a"/>
+<text x="219" y="70" font-size="17" font-weight="600" fill="#ffffff">Reset</text>
+<text x="219" y="94" font-size="12.5" fill="#e8e6e1" opacity=".85">kill leftovers,</text>
+<text x="219" y="111" font-size="12.5" fill="#e8e6e1" opacity=".85">restore home folder</text>
+<path d="M374 85h10" stroke="#8a8d93" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="390" y="40" width="165" height="90" rx="10" fill="#24272d"/>
+<text x="404" y="70" font-size="17" font-weight="600" fill="#ffffff">Session</text>
+<text x="404" y="94" font-size="12.5" fill="#e8e6e1" opacity=".85">browser, help chat,</text>
+<text x="404" y="111" font-size="12.5" fill="#e8e6e1" opacity=".85">USB sticks; no disks</text>
+<path d="M559 85h10" stroke="#8a8d93" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="575" y="40" width="165" height="90" rx="10" fill="#24272d"/>
+<text x="589" y="70" font-size="17" font-weight="600" fill="#ffffff">Log out</text>
+<text x="589" y="94" font-size="12.5" fill="#e8e6e1" opacity=".85">logind kills every</text>
+<text x="589" y="111" font-size="12.5" fill="#e8e6e1" opacity=".85">guest process</text>
+<text x="20" y="26" font-size="12" fill="#8a8d93">every guest login starts from the same clean home folder</text>
+</svg>

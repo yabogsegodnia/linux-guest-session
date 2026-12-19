@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Help chat
+Comment=Ask how to use this computer
+Exec=chromium --app=http://127.0.0.1:8765/ --user-data-dir=/home/guest/.local/share/help-chat --password-store=basic --class=guest-help
+Icon=help-browser
+StartupWMClass=guest-help
+Categories=Utility;

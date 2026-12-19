@@ -1,0 +1,11 @@
+#!/bin/bash
+# pam_exec hook (display manager session): on each guest login, end leftovers of the
+# previous guest session and restore the home folder from the template.
+[ "${PAM_USER:-}" = guest ] && [ "${PAM_TYPE:-}" = open_session ] || exit 0
+loginctl terminate-user guest 2>/dev/null
+pkill -KILL -u guest 2>/dev/null
+sleep 0.5
+rsync -a --delete /usr/local/share/guest-session/home/ /home/guest/
+chown -R guest:guest /home/guest
+chmod 700 /home/guest
+exit 0

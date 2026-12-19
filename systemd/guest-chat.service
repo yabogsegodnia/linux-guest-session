@@ -1,0 +1,9 @@
+[Unit]
+Description=Help chat for the guest session (127.0.0.1:8765)
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/local/lib/guest-session/chat/server.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

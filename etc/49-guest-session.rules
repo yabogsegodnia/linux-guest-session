@@ -1,0 +1,8 @@
+// Guest session: no disk actions that would pop up an admin password prompt
+// (a file manager offers to mount internal disks). USB sticks keep working.
+polkit.addRule(function (action, subject) {
+    var usb = ["filesystem-mount", "encrypted-unlock", "eject-media", "power-off-drive"];
+    if (subject.user == "guest" && action.id.indexOf("org.freedesktop.udisks2.") == 0
+        && usb.indexOf(action.id.substring(24)) < 0)
+        return polkit.Result.NO;
+});
